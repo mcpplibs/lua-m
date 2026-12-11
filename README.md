@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/lua) as the `lua` feature (`import mcpplibs.mwrap.lua;`). This repository and its published packages stay as they are and get no new releases.
+
 # lua
 
 > Lua 5.4, the embeddable scripting language, through C++23 modules.
